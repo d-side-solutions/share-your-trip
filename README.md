@@ -16,7 +16,7 @@ A lightweight web app for splitting transport and shared expenses among trip par
 
 ## Tech Stack
 
-- **Vue 3** (CDN, no build step)
+- **Vue 3** (self-hosted in `vendor/`, no build step)
 - **Vanilla CSS** (no framework)
 - **ES Modules** (no bundler)
 - **OpenRouteService API** (optional, for geocoding and routing)
